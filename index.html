@@ -33,15 +33,11 @@ h2{font-size:min(4.45vw,7.4vh);margin-bottom:5vmin}
 h3{font-size:1.18em;letter-spacing:-.035em;line-height:1.2}
 p{color:var(--muted);margin-top:.38em;text-wrap:pretty}
 .hero:before,.hero:after,.end:before{content:"";position:absolute;inset:0;pointer-events:none}
-.hero:before{left:49%;background:url(images/working.png) center 54%/cover}
-.hero:after{background:linear-gradient(90deg,#0b1f3a 0% 49%,#0b1f3ae6 52%,transparent 70%),linear-gradient(0deg,#071b36bf,transparent 47%,#071b3655)}
 .hero>*,.end>*{position:relative;z-index:1}
 .hero strong,.end strong{color:#69acff;font-weight:inherit}
 .hero p{font-size:1.23em;color:#d5e3f6;margin:1.1em 0 2.1em;letter-spacing:-.02em}
 .speaker{display:flex;gap:.9em;align-items:center}
-.speaker img{width:3.1em;border:2px solid #ffffff55;border-radius:50%}
 small{display:block;color:var(--muted);font-size:.82em;margin-top:.15em}
-.meta{width:3.5em;margin-bottom:1.25em}
 .grid,.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)}
 .two{grid-template-columns:repeat(2,1fr)}
 article,.panel{border:1px solid var(--line);border-radius:12px;padding:2.7vmin;position:relative}
@@ -99,10 +95,7 @@ header img{width:42vw;margin-left:-6%}
 footer{bottom:calc(3% + 1.2em);font-size:.85em}
 h1{font-size:10.7vw}h2{font-size:7.8vw;margin-bottom:3vh}
 .hero{justify-content:flex-end}
-.hero:before{left:0;bottom:38%;background-position:center 48%}
-.hero:after{background:linear-gradient(#071b3699,transparent 25%,#0b1f3a 61%)}
 .hero p{font-size:1.08em;margin:.85em 0 1.35em}
-.hero .meta{display:none}
 .grid,.plan{grid-template-columns:1fr 1fr}
 .stats,.split,.links,.flow,.two{display:flex;flex-direction:column;gap:1.5vh}
 .stats article,.flow article{display:flex;align-items:center;gap:3vw;padding:3vw}
@@ -134,19 +127,20 @@ td,th{padding:.5em}
 }
 .center .icon{margin:0 auto 1em}.row .icon{margin:0}.flow article{display:flex;flex-direction:column}@media(max-aspect-ratio:1/1){.flow article{flex-direction:row}.flow article div{display:flex;align-items:center;gap:2vw}}main{height:100%}
 .dark header{mix-blend-mode:screen}
-.hero:before{left:51%}
-.hero:after{background:linear-gradient(90deg,#0b1f3a 0% 51%,#0b1f3ae6 55%,transparent 72%),linear-gradient(0deg,#071b36bf,transparent 47%,#071b3655)}
+.hero:before{left:58%;background:url(images/working.jpeg) left 32%/cover}
+.hero:after{background:linear-gradient(90deg,#0b1f3a 58%,transparent 63%),linear-gradient(0deg,#071b3699,transparent 45%,#071b3633)}
 @media(max-aspect-ratio:1/1){
-.hero:before{left:0;background-position:center 46%}
-.hero:after{background:linear-gradient(#071b36bb,transparent 22%,#0b1f3a 61%)}
+.hero:before{left:0;bottom:38%;background-position:left 28%}
+.hero:after{background:linear-gradient(#071b36bb,transparent 22%,#0b1f3a 60%)}
 }
+@media(min-aspect-ratio:3/5) and (max-aspect-ratio:1/1){.hero:before{background-position:left 19%}}
 @media(max-width:360px){
 .grid,.two{gap:5px}
 article,.row{padding:6px}
 }
 </style><body class="dark">
 <div id="progress"></div>
-<header><img src="images/logo.png" alt="Outlier Synapse"><button id="full" aria-label="Toggle fullscreen" title="Fullscreen"></button></header>
+<header><img src="images/logo-white.png" alt="Outlier Synapse"><button id="full" aria-label="Toggle fullscreen" title="Fullscreen"></button></header>
 <main></main>
 <button id="prev" aria-label="Previous slide"></button>
 <button id="next" aria-label="Next slide"></button>
@@ -176,7 +170,6 @@ ig:'M8 3h8q5 0 5 5v8q0 5-5 5H8q-5 0-5-5V8q0-5 5-5M16 12a4 4 0 1 1-8 0 4 4 0 1 1 
 linkedin:'M4 9v11M4 4v.3M10 20V9m0 5c0-6 10-7 10 0v6'}
 const svg=k=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[k]}"/></svg>`
 for(const k of ['full','prev','next']) $('#'+k).innerHTML=svg(k)
-const meta='<svg class="meta" viewBox="0 0 80 54" fill="none" stroke="#489aff" stroke-width="7"><path d="M40 26C30 10 25 6 19 6 10 6 4 25 4 36 4 49 16 54 25 41L45 14C58-5 72 12 76 34 78 51 63 54 54 44Z"/></svg>'
 const slides=[]
 function add(title,body,cls=''){
  slides.push(`<section class="${cls}"><div class="content">${title?'<h2>'+title+'</h2>':''}${body}</div></section>`)
@@ -189,9 +182,9 @@ const icon=k=>'<span class="icon">'+svg(k)+'</span>'
 const num=i=>'<span class="num">'+pad(i+1)+'</span>'
 const grid=items=>'<div class="grid">'+items.map(([k,n,d])=>card(n,d,k?icon(k):'')).join('')+'</div>'
 const rows=(items,cls='grid two',mark)=>`<div class="${cls}">${items.map((n,i)=>card(n,'',mark?icon(mark):num(i),'row')).join('')}</div>`
-add('',meta+`<h1>Meta Ads<br>for <strong>Beginners</strong></h1>
+add('',`<h1>Meta Ads<br>for <strong>Beginners</strong></h1>
 <p>Your Step-by-Step Guide to<br>Facebook &amp; Instagram Advertising</p>
-<div class="speaker"><img src="images/headshot.png" alt=""><div><b>By Vineeth Ganji</b><small>Founder, Outlier Synapse</small></div></div>`,'hero')
+<div class="speaker"><div><b>By Vineeth Ganji</b><small>Founder, Outlier Synapse</small></div></div>`,'hero')
 add('',`<div class="split"><img src="images/headshot.png" alt="Vineeth Ganji"><div><span class="tag">About me</span><h2>Vineeth Ganji</h2><h3>Founder of Outlier Synapse</h3><div class="list">
 <article>I worked at top marketing agencies and ran ads for Shark Tank brands.</article>
 <article>I led operations and growth in investment banking.</article>
