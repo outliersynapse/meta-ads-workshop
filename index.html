@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Meta Ads for Beginners · Vineeth Ganji</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#0B1F3A;--blue:#1F6FEB;--line:#e2e8f0;--soft:#eff6ff;--muted:#50627a;--gap:clamp(10px,1.4vmin,24px)}
+body{margin:0;background:white;color:var(--ink);font:500 clamp(15px,min(1.48vw,2.5vh),32px)/1.4 Inter,Arial,sans-serif;height:100vh;height:100dvh;overflow:hidden;touch-action:pan-y pinch-zoom}
+.dark{background:var(--ink);color:white;--muted:#c3d4ec;--line:#ffffff42}
+header,footer{position:absolute;z-index:2;left:5%;width:90%;display:flex;align-items:center;justify-content:space-between}
+header{top:4%;height:7%}
+header img{width:min(19vw,32vh);margin-left:-2.6%;mix-blend-mode:multiply}
+.dark header img{filter:invert(1) hue-rotate(180deg);mix-blend-mode:screen}
+footer{bottom:4%;font-size:.76em;font-variant-numeric:tabular-nums;gap:1em;justify-content:center;font-weight:700}
+footer span{width:5em;height:2px;background:var(--line)}
+footer output{color:var(--muted)}
+#progress{position:absolute;z-index:4;top:0;height:4px;background:var(--blue)}
+button,a{font:inherit;color:inherit;cursor:pointer;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:50%;background:#ffffff0d;width:2.5em;height:2.5em}
+button:hover,a:hover{color:white;background:var(--blue);border-color:transparent}
+button:disabled{opacity:.4;pointer-events:none}
+button svg{width:1.2em;height:1.2em}
+#prev,#next{position:absolute;top:50%;transform:translateY(-50%);z-index:3}
+#prev{left:2%}#next{right:2%}
+section{display:none;height:100%;padding:14vh 10vw 11vh;flex-direction:column;justify-content:center;position:relative;--accent:var(--blue)}
+section.active{display:flex}
+h1,h2,h3,p{margin:0}
+h1,h2{font-weight:800;letter-spacing:-.055em;line-height:1.06;text-wrap:balance}
+h1{font-size:min(6.8vw,12vh)}
+h2{font-size:min(4.45vw,7.4vh);margin-bottom:5vmin}
+h3{font-size:1.18em;letter-spacing:-.035em;line-height:1.2}
+p{color:var(--muted);margin-top:.38em;text-wrap:pretty}
+.hero:before,.hero:after,.end:before{content:"";position:absolute;inset:0;pointer-events:none}
+.hero:before{left:49%;background:url(images/working.png) center 54%/cover}
+.hero:after{background:linear-gradient(90deg,#0b1f3a 0% 49%,#0b1f3ae6 52%,transparent 70%),linear-gradient(0deg,#071b36bf,transparent 47%,#071b3655)}
+.hero>*,.end>*{position:relative;z-index:1}
+.hero strong,.end strong{color:#69acff;font-weight:inherit}
+.hero p{font-size:1.23em;color:#d5e3f6;margin:1.1em 0 2.1em;letter-spacing:-.02em}
+.speaker{display:flex;gap:.9em;align-items:center}
+.speaker img{width:3.1em;border:2px solid #ffffff55;border-radius:50%}
+small{display:block;color:var(--muted);font-size:.82em;margin-top:.15em}
+.meta{width:3.5em;margin-bottom:1.25em}
+.grid,.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)}
+.two{grid-template-columns:repeat(2,1fr)}
+article,.panel{border:1px solid var(--line);border-radius:12px;padding:2.7vmin;position:relative}
+article p{font-size:.92em}
+.icon,.num{display:grid;place-items:center;background:var(--soft);color:var(--accent);width:2.35em;height:2.35em;border-radius:10px;margin-bottom:1em;font-weight:700;flex:none}
+.icon svg{width:1.3em}
+.row{display:flex;align-items:center;gap:1em}
+.row .num{margin:0}
+.row h3{font-size:1.04em}
+.split{display:grid;grid-template-columns:2fr 3fr;align-items:center;gap:6vw}
+.split img{width:100%;max-height:62vh;object-fit:cover;border-radius:20px}
+.split h2{margin:.25em 0}
+.list{display:grid;gap:0}
+.list article{border:none;border-bottom:1px solid var(--line);border-radius:0;padding:1.6vmin 0}
+label,.tag{color:var(--accent);text-transform:uppercase;letter-spacing:.12em;font-weight:700;font-size:.78em}
+.stats b{display:block;color:var(--blue);font-size:clamp(44px,5.3vw,120px);letter-spacing:-.06em;margin-bottom:.45em}
+.stats article{background:linear-gradient(155deg,var(--soft),white);padding:4vmin}
+table{width:100%;border-spacing:0;text-align:left;margin-top:4vmin;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+td,th{padding:1em;border-bottom:1px solid var(--line)}
+tr:last-child>*{border:none}
+tr>*:last-child{background:var(--soft);color:#185abf}
+.tree{text-align:center}
+.tree article{padding:1.5vmin;background:var(--soft);border-color:#c9dfff}
+.tree>article{width:34%;margin:auto;background:var(--blue);color:white}
+.tree>article p{color:white}
+.tree svg{width:100%;height:6vh;display:block}
+.branches{display:grid;grid-template-columns:1fr 1fr;gap:2%}
+.branches .branches article{background:white}
+.funnel{display:grid;grid-template-columns:45% 1fr;gap:5vw}
+.funnel svg{width:100%;height:100%;position:absolute}
+.funnel>div:first-child{position:relative}
+.funnel b{position:absolute;left:50%;transform:translate(-50%,-50%);color:white}
+.funnel article{padding:2.6vmin 0}
+.red{--accent:#c63737;--soft:#fff1ef}
+.green{--accent:#087659;--soft:#e5faf1}
+.flow{grid-template-columns:repeat(5,1fr);gap:2vw}
+.flow article{padding:3vmin 1.3vw}
+.flow article+article:before{content:'→';position:absolute;left:calc(-1vw - .8em);top:43%;color:var(--blue);background:white;width:1.6em;text-align:center}
+.center{align-items:center;text-align:center}
+.center .icon{font-size:2em;border-radius:50%}
+.end:before{background:radial-gradient(ellipse at 90% 85%,#164f9b,transparent 60%)}
+.end h1{font-size:min(6.2vw,10vh)}
+.links{display:flex;gap:1em;margin-top:1em}
+a{width:auto;text-decoration:none;border-radius:12px;padding:1.6em 1.3em;gap:.7em}
+a svg{width:1.3em}
+.plan{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
+.plan h3{margin-top:.8em;font-size:1.05em}
+.plan article:last-child{grid-column:span 2;background:var(--soft)}
+@media(max-aspect-ratio:1/1){
+body{font-size:clamp(14px,2.65vw,23px)}
+section{padding:12dvh 6vw}
+header img{width:42vw;margin-left:-6%}
+#prev,#next{top:auto;bottom:3%;transform:none;width:3em;height:3em}
+#prev{left:6%}#next{right:6%}
+footer{bottom:calc(3% + 1.2em);font-size:.85em}
+h1{font-size:10.7vw}h2{font-size:7.8vw;margin-bottom:3vh}
+.hero{justify-content:flex-end}
+.hero:before{left:0;bottom:38%;background-position:center 48%}
+.hero:after{background:linear-gradient(#071b3699,transparent 25%,#0b1f3a 61%)}
+.hero p{font-size:1.08em;margin:.85em 0 1.35em}
+.hero .meta{display:none}
+.grid,.plan{grid-template-columns:1fr 1fr}
+.stats,.split,.links,.flow,.two{display:flex;flex-direction:column;gap:1.5vh}
+.stats article,.flow article{display:flex;align-items:center;gap:3vw;padding:3vw}
+.stats b{margin:0;font-size:9vw;min-width:30vw}
+.split{align-items:stretch}
+.split img{width:29vw;max-height:22vh;aspect-ratio:1}
+.row,.flow article{padding:1.4vh 2vw}
+.flow article+article:before{display:none}
+.flow .num{margin:0}
+.flow h3{min-width:24vw}
+.flow p{margin:0}
+.icon{margin-bottom:.55em}
+td,th{padding:2vw}
+.tree>article{width:66%}
+.tree svg{height:4vh}
+.tree article{padding:1.6vw}
+.funnel{grid-template-columns:35% 1fr;gap:3vw}
+.funnel article{padding:2vh 0}
+.funnel b{font-size:.81em}
+.end h1{font-size:10vw}
+.plan article:last-child{grid-column:span 2}
+}
+@media(max-height:540px) and (orientation:landscape){
+body{font-size:3.25dvh}
+h2{margin-bottom:3vh}
+article,.row,.panel,.funnel article{padding:1.8vh}
+.icon{margin-bottom:.5em}
+td,th{padding:.5em}
+}
+.center .icon{margin:0 auto 1em}.row .icon{margin:0}.flow article{display:flex;flex-direction:column}@media(max-aspect-ratio:1/1){.flow article{flex-direction:row}.flow article div{display:flex;align-items:center;gap:2vw}}main{height:100%}
+.dark header{mix-blend-mode:screen}
+.hero:before{left:51%}
+.hero:after{background:linear-gradient(90deg,#0b1f3a 0% 51%,#0b1f3ae6 55%,transparent 72%),linear-gradient(0deg,#071b36bf,transparent 47%,#071b3655)}
+@media(max-aspect-ratio:1/1){
+.hero:before{left:0;background-position:center 46%}
+.hero:after{background:linear-gradient(#071b36bb,transparent 22%,#0b1f3a 61%)}
+}
+@media(max-width:360px){
+.grid,.two{gap:5px}
+article,.row{padding:6px}
+}
+</style><body class="dark">
+<div id="progress"></div>
+<header><img src="images/logo.png" alt="Outlier Synapse"><button id="full" aria-label="Toggle fullscreen" title="Fullscreen"></button></header>
+<main></main>
+<button id="prev" aria-label="Previous slide"></button>
+<button id="next" aria-label="Next slide"></button>
+<footer><b id="current"></b><span></span><output>20</output></footer>
+<script>
+const $=s=>document.querySelector(s)
+const paths={
+full:'M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5',
+prev:'M15 5l-7 7 7 7',next:'M9 5l7 7-7 7',
+sales:'M2 4h3l3 12h11l2-9H6M10 20h.1M18 20h.1',
+leads:'M15 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M3 21a8 7 0 0 1 13-5m0 3h6m-3-3v6',
+traffic:'M4 3l6 18 3-7 7-4zM14 15l6 6',
+chat:'M4 4h16v13H9l-5 4zM8 9h8m-8 4h5',
+voice:'M3 9h5l12-5v16L8 15H3zM8 9v6l2 6H6l-2-6',
+app:'M7 2h10q2 0 2 2v16q0 2-2 2H7q-2 0-2-2V4q0-2 2-2M11 18h2',
+money:'M3 6h18v14H3V6l15-4v4m3 5h-6v4h6',
+date:'M4 5h16v16H4zM4 10h16M8 3v4m8-4v4',
+grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
+chart:'M4 20v-5m7 5V9m7 11V4',
+tune:'M3 7h4m4 0h10M3 17h10m4 0h4M7 5h4v4H7zm6 10h4v4h-4z',
+clock:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2',
+pen:'M3 21l1-5L17 3l4 4L8 20zM14 6l4 4',
+book:'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14',
+pause:'M9 6v12m6-12v12',
+check:'M4 12l5 5L20 6',cross:'M6 6l12 12M18 6L6 18',
+ig:'M8 3h8q5 0 5 5v8q0 5-5 5H8q-5 0-5-5V8q0-5 5-5M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0M17 7h.1',
+linkedin:'M4 9v11M4 4v.3M10 20V9m0 5c0-6 10-7 10 0v6'}
+const svg=k=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[k]}"/></svg>`
+for(const k of ['full','prev','next']) $('#'+k).innerHTML=svg(k)
+const meta='<svg class="meta" viewBox="0 0 80 54" fill="none" stroke="#489aff" stroke-width="7"><path d="M40 26C30 10 25 6 19 6 10 6 4 25 4 36 4 49 16 54 25 41L45 14C58-5 72 12 76 34 78 51 63 54 54 44Z"/></svg>'
+const slides=[]
+function add(title,body,cls=''){
+ slides.push(`<section class="${cls}"><div class="content">${title?'<h2>'+title+'</h2>':''}${body}</div></section>`)
+}
+const pad=n=>String(n).padStart(2,'0')
+function card(name,desc='',before='',cls=''){
+ return `<article class="${cls}">${before}<div><h3>${name}</h3>${desc?'<p>'+desc+'</p>':''}</div></article>`
+}
+const icon=k=>'<span class="icon">'+svg(k)+'</span>'
+const num=i=>'<span class="num">'+pad(i+1)+'</span>'
+const grid=items=>'<div class="grid">'+items.map(([k,n,d])=>card(n,d,k?icon(k):'')).join('')+'</div>'
+const rows=(items,cls='grid two',mark)=>`<div class="${cls}">${items.map((n,i)=>card(n,'',mark?icon(mark):num(i),'row')).join('')}</div>`
+add('',meta+`<h1>Meta Ads<br>for <strong>Beginners</strong></h1>
+<p>Your Step-by-Step Guide to<br>Facebook &amp; Instagram Advertising</p>
+<div class="speaker"><img src="images/headshot.png" alt=""><div><b>By Vineeth Ganji</b><small>Founder, Outlier Synapse</small></div></div>`,'hero')
+add('',`<div class="split"><img src="images/headshot.png" alt="Vineeth Ganji"><div><span class="tag">About me</span><h2>Vineeth Ganji</h2><h3>Founder of Outlier Synapse</h3><div class="list">
+<article>I worked at top marketing agencies and ran ads for Shark Tank brands.</article>
+<article>I led operations and growth in investment banking.</article>
+<article>Today, I build growth systems through Outlier Synapse.</article></div></div></div>`)
+add('Today’s agenda',rows(['Why social media matters','How Meta Ads work','Campaigns, funnels and targeting','Common mistakes and best practices','Live demo and free tools','Your 7-day action plan']))
+add('Why social media matters in India',`<div class="grid stats">${[['500M+','Social media users','34.1% of the population'],['806M','Internet users','55.3% of the population'],['92%','Of businesses on Meta','Micro, small or medium enterprises (MSMEs)']].map(([n,t,d])=>card(t,d,'<b>'+n+'</b>')).join('')}</div>`)
+add('What are Meta Ads?',`<p>Meta Ads are paid ads on Facebook, Instagram, Messenger and the Audience Network.</p>
+<table><tr><th></th><th>Organic posts</th><th>Paid ads</th></tr>
+<tr><th>Cost</th><td>Free</td><td>You set a budget</td></tr><tr><th>Speed</th><td>Slow growth</td><td>Instant reach</td></tr>
+<tr><th>Audience</th><td>Limited reach</td><td>Target specific people</td></tr><tr><th>Scale</th><td>Depends on sharing</td><td>Grow with your budget</td></tr></table>`)
+const fork='<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M50 0V20M24.5 40V20H75.5V40" fill="none" stroke="#77aafa" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>'
+const branch='<div>'+card('Ad set','Audience, budget and placements')+fork+'<div class="branches">'+card('Ad','Creative').repeat(2)+'</div></div>'
+add('Campaign structure','<div class="tree">'+card('Campaign','Objective')+fork+'<div class="branches">'+branch.repeat(2)+'</div></div>')
+add('Campaign objectives',grid([
+ ['sales','Sales','Get more purchases.'],['leads','Leads','Collect enquiries and contact details.'],['traffic','Traffic','Bring people to your website.'],
+ ['chat','Engagement','Get comments, shares or messages.'],['voice','Awareness','Introduce your brand to more people.'],['app','App promotion','Get people to install or use your app.']]))
+add('The marketing funnel',`<div class="funnel"><div><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path fill="#1f6feb" d="M0 0H100L88 32H12Z"/><path fill="#1452b0" d="M13 34H87L75 66H25Z"/><path fill="#0b3069" d="M26 68H74L63 100H37Z"/></svg>
+<b style="top:16%">TOFU</b><b style="top:50%">MOFU</b><b style="top:84%">BOFU</b></div><div class="list">
+${card('Top of funnel · Awareness','Reach a broad audience with 20–30% of your budget.')}
+${card('Middle of funnel · Consideration','Use 20–30% to reach people who engaged with your content.')}
+${card('Bottom of funnel · Conversion','Use the remaining budget to retarget website visitors and people who left items in their cart.')}</div></div>`)
+add('Audience targeting',`<div class="split">${rows(['Who is your customer?','Where are they?','What do they like?','What do they do online?'],'list')}<div class="list">${card('Core','Choose people by demographics and interests.')+card('Custom','Use your own data to reach existing customers or visitors.')+card('Lookalike','Find people similar to your customers.')}</div></div>`)
+add('Campaign settings',grid([
+ ['money','Budget','Set a daily amount or a total for the campaign’s lifetime.'],['date','Schedule','Choose start and end dates.'],['grid','Placements','Let Meta choose where ads appear or pick manually.'],
+ ['chart','Bidding','Highest volume is the default bid strategy.'],['tune','Optimization','Choose the result Meta should aim for.'],['clock','Attribution','Count results within 7 days of a click or 1 day of a view.']]))
+add('Ad terms glossary',grid([
+ ['','CPM','Cost per 1,000 ad impressions.'],['','CPC','Cost per click.'],['','CTR','Click-through rate. The percentage of impressions that led to clicks.'],
+ ['','CPA','Cost per action, such as a sale.'],['','ROAS','Return on ad spend. Revenue per rupee spent on ads.'],['','Impressions','Total times your ad appeared.'],
+ ['','Reach','Number of people who saw your ad.'],['','Frequency','Average times each person saw your ad.'],['','Conversion rate','Percentage of visitors who took the desired action.']]))
+add('Why people lose money',rows(['No clear objective','Targeting the wrong audience','Weak visuals or ad copy','Running ads without testing','Ignoring the data','Sending traffic to poor landing pages'],'grid two','cross'),'red')
+add('Best practices',rows(['Start with a clear goal','Use Advantage+ targeting','Test 3–5 different ads','Design for mobile first','Track results with Meta Pixel','Start small and scale gradually'],'grid two','check'),'green')
+add('The perfect ad formula','<div class="flow">'+[['Hook','Stop the scroll.'],['Problem','Name the pain point.'],['Solution','Present your offer.'],['Proof','Show social proof.'],['CTA','Give one clear next step.']].map(([t,d],i)=>card(t,d,num(i))).join('')+'</div>')
+add('',icon('pause')+'<h2>Live Demo:<br>Meta Ads Manager Walkthrough</h2>','center')
+add('Free tools',grid([
+ ['grid','Meta Business Suite','Manage Facebook and Instagram for free.'],['pen','Canva','Design ad visuals for free.'],['book','Meta Ad Library','See which ads competitors are running.'],
+ ['chart','Google Analytics','Track results on your website.'],['chat','ChatGPT','Write and refine ad copy.'],['app','Meta Blueprint','Take free courses on Meta Ads.']]))
+add('Pro tips',rows(['Start with ₹300–500 per day','Use video when possible','Retarget website visitors','Test one variable at a time','Check ads daily in the first week','Use WhatsApp ads in India','Apply what works in the Ad Library','Prioritize creative over audience tweaks']))
+add('The future of Meta Ads',rows(['AI is getting better at finding the right audience.','Ad costs in India are still affordable.','Starting early can give you an advantage in your niche.','Video and Reels are growing fast.','WhatsApp is becoming more closely integrated with Meta Ads.'],'list'))
+add('Your 7-day action plan','<div class="plan">'+['Set up Meta Business Suite','Create a Facebook Page','Install Meta Pixel','Study competitors in the Ad Library','Create your first campaign','Monitor and learn','Review and optimize'].map((s,i)=>card(s,'','<span class="tag">Day '+(i+1)+'</span>')).join('')+'</div>')
+add('',`<h1>Let’s Build Your<br><strong>Growth Engine</strong></h1><p>Connect with me</p><div class="links">
+<a href="https://instagram.com/vineeth_ganji" target="_blank" rel="noopener" aria-label="Instagram @vineeth_ganji">${svg('ig')} @vineeth_ganji</a>
+<a href="https://linkedin.com/in/vineeth-ganji" target="_blank" rel="noopener" aria-label="LinkedIn Vineeth Ganji">${svg('linkedin')} Vineeth Ganji</a></div>`,'center end')
+$('main').innerHTML=slides.join('')
+const deck=[...document.querySelectorAll('section')]
+let index=0
+function fit(){
+ const slide=deck[index],box=slide.firstElementChild
+ box.style.zoom=1
+ const height=innerHeight*.755
+ const ratio=Math.min(height/box.offsetHeight,box.clientWidth/box.scrollWidth,1)
+ if(ratio<1)box.style.zoom=ratio
+}
+function show(n){
+ deck[index].classList.remove('active')
+ index=Math.max(0,Math.min(n,deck.length-1))
+ deck[index].classList.add('active')
+ document.body.classList.toggle('dark',index===0||index===19)
+ $('#current').textContent=pad(index+1)
+ $('#prev').disabled=index===0
+ $('#next').disabled=index===19
+ $('#progress').style.width=(index+1)*5+'%'
+ fit()
+}
+$('#prev').onclick=()=>show(index-1)
+$('#next').onclick=()=>show(index+1)
+$('#full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()
+if(!document.fullscreenEnabled)$('#full').style.display='none'
+addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey)return
+ const d={ArrowLeft:-1,ArrowRight:1,ArrowDown:1,ArrowUp:-1,' ':1}[e.key]
+ if(d){e.preventDefault();show(index+d)}
+})
+let start
+addEventListener('touchstart',e=>start=e.touches.length===1?e.touches[0]:null,{passive:true})
+addEventListener('touchend',e=>{
+ if(!start)return
+ const end=e.changedTouches[0],dx=start.clientX-end.clientX
+ if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(start.clientY-end.clientY))show(index+Math.sign(dx))
+ start=null
+})
+addEventListener('resize',fit)
+show(0)
+document.fonts.ready.then(fit)
+</script>
+</body></html>
