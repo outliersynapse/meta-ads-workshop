@@ -2,7 +2,7 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Meta Ads for Beginners · Vineeth Ganji</title>
+<title>Social Media &amp; Meta Ads · Vineeth Ganji</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <style>
@@ -138,13 +138,145 @@ td,th{padding:.5em}
 .grid,.two{gap:5px}
 article,.row{padding:6px}
 }
+/* Workshop */
+nav{display:flex;gap:.55em}
+nav button{background:white;color:var(--ink);border-color:#e2e8f0}
+.dark nav button{background:#0b1f3acc;color:white}
+nav button:hover{background:var(--blue);color:white}
+body:not(.dark) main{background:radial-gradient(ellipse at top right,#f0f7ff,transparent 48%)}
+body:not(.dark) main:before{content:"";position:absolute;right:0;top:0;width:30%;height:31%;background:radial-gradient(#aacafa 1px,transparent 1.5px) 0 0/14px 14px;mask-image:linear-gradient(220deg,#000,transparent 70%)}
+.hero h1{font-size:min(4.75vw,8.4vh)}
+.hero p{font-size:1.08em}
+.hero .content{width:60%}
+h2{font-size:min(3.65vw,6.6vh);margin-bottom:3.2vmin}
+.kicker,.caption{display:flex;align-items:center;gap:.7em}
+.kicker{color:#185cc5;font-size:.73em;letter-spacing:.13em;text-transform:uppercase;font-weight:700;margin-bottom:.75em}
+.kicker svg,.caption svg{width:1.4em;flex:none}
+.caption{color:#154687;font-size:.9em;margin-top:2.4vmin;border-left:3px solid var(--blue);background:#eef6ff;padding:.8em 1em;border-radius:0 9px 9px 0}
+.duo,#calc{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:3vw}
+.duo>div{min-width:0}
+article{background:white;padding:2.2vmin}
+.duo article{height:100%}
+.steps article{border:none;border-radius:0;background:none;padding:1.25vmin 0}
+.steps article+article{border-top:1px solid var(--line)}
+.steps .num{border-radius:50%;font-size:.86em}
+article p{margin-top:.2em}
+.icon{margin-bottom:.65em}
+blockquote,.receipt{margin:0;padding:1.25em;border-radius:18px;background:linear-gradient(125deg,#0b1f3a,#114681);color:white}
+blockquote{font-size:1.48em;font-weight:600;line-height:1.32;letter-spacing:-.03em}
+blockquote em{color:#9fd2ff;font-style:normal;border-bottom:2px dotted}
+.content>blockquote{margin-top:1em;margin-bottom:1em}
+.receipt small,.receipt p{color:#cde6ff}
+.receipt strong{display:block;font-size:1.5em}
+.big{font-size:3em;letter-spacing:-.05em;font-weight:800}
+.receipt table{margin:1em 0;background:white;color:var(--ink)}
+table{margin-top:0;font-size:.95em;background:white}
+td,th{padding:.78em 1em}
+th,tr>th:last-child{background:var(--ink);color:white}
+.compare tr>td:first-child{color:#a32c31;background:#fff3f1}
+.compare tr>td:last-child{color:#09654c;background:#ecfbf4}
+.mock{padding:1em;background:white;border:1px solid #cfdbed;box-shadow:0 10px 40px #0b306913;border-radius:19px;max-width:20em;margin:auto;font-size:.9em}
+.mock .cake{width:100%;display:block;border-radius:7px;margin:.65em 0}
+.mock b:before{content:"";display:inline-block;width:.8em;height:.8em;background:#ff9273;border-radius:50%;margin-right:.45em}
+.fake{background:#e2f6ef;color:#09654c;padding:.5em;text-align:center;border-radius:7px;margin-top:.65em;font-weight:700}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.content>a{font-size:.8em;margin-top:1em;color:#1758b8;border:none;width:fit-content;height:auto;border-radius:4px}
+.content>a:hover{background:var(--soft)}
+.terms,.fields,.demo{display:grid;grid-template-columns:1fr 1fr;gap:.65em 1.6em}
+.terms>div{padding:.62em 0;border-bottom:1px solid var(--line)}
+.terms strong{float:right;color:#1c62cf}
+.terms small{display:inline;margin-left:.8em}
+label{color:var(--ink);letter-spacing:0;text-transform:none;font-size:.86em}
+.fields label{display:flex;flex-direction:column;justify-content:end}
+input{accent-color:var(--blue);font:inherit;border:1px solid #b7cbe5;padding:.52em;border-radius:8px;width:100%;min-width:0;margin-top:.3em;color:var(--ink)}
+.fields{gap:.7em}
+.fields button{border-radius:9px;width:auto;height:auto;background:var(--soft);color:#1557bc;font-size:.9em}
+#results{padding:1.2em;border-radius:16px;background:var(--ink);color:white}
+#results>div{display:flex;justify-content:space-between;align-items:center;padding:.64em 0;gap:.6em;border-bottom:1px solid #ffffff24}
+#results>div:last-child{color:#83f9c8;border:none;font-size:1.08em}
+#results.loss>div:last-child{color:#ffafa5}
+.demo label{display:flex;align-items:center;gap:.7em;padding:.9em .3em;border-bottom:1px solid var(--line);cursor:pointer}
+.demo input{width:1.2em;height:1.2em;flex:none;margin:0}
+.demo label:has(:checked){color:#097157}
+.tools a{display:block;width:auto;height:auto;padding:1.25em;border-radius:12px;background:white;font-size:.94em}
+.tools a:hover{color:var(--blue);border-color:currentColor}
+.links a{height:auto;text-align:left;padding:1em}
+.links svg{width:min(11vw,20vh);height:auto;background:white;border-radius:6px;fill:#0b1f3a}
+.end h1{font-size:min(5.1vw,9vh)}
+dialog{color:var(--ink);width:min(840px,92vw);max-height:85dvh;border:none;border-radius:18px;padding:1.3em}
+dialog::backdrop{background:#02153599}
+dialog button{width:auto;height:auto;padding:.8em;border-radius:8px;font-size:16px;justify-content:flex-start;text-align:left}
+#close{float:right}
+#jump{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:1.6em}
+#jump button{border-color:#dce4ec}
+@media(max-aspect-ratio:1/1){
+.hero .content{width:100%}
+.hero h1{font-size:min(8.3vw,5.1dvh)}
+.hero p{font-size:.96em}
+.hero:after{background:linear-gradient(#071b36bb,transparent 21%,#0b1f3a 55%)}
+h2{font-size:7.1vw}
+.duo,#calc,#jump,.terms{grid-template-columns:1fr}
+.duo,#calc{gap:1em}
+.caption{margin-top:1em}
+td,th{padding:.65em .45em;overflow-wrap:anywhere}
+table{table-layout:fixed}
+.terms{gap:.15em}
+.terms>div{padding:.54em 0}
+.mock{max-width:26em}
+.mock>.cake{height:13dvh;width:auto;margin:.5em auto}
+blockquote{font-size:1.3em}
+.steps article{padding:.7em 0}
+.demo{grid-template-columns:1fr;gap:0}
+.demo label{padding:.88em 0;font-size:1em}
+.links{align-items:center}
+.links a{width:100%}
+.links svg{width:23vw}
+.end h1{font-size:9vw}
+.tools a{padding:.8em}
+#results{padding:.75em}
+#results>div{padding:.32em 0}
+nav button{width:2.25em;height:2.25em}
+}
+@media(max-height:540px) and (orientation:landscape){
+.hero h1{font-size:7.5vh}
+.hero p{font-size:1em}
+.terms>div,.demo label,td,th{padding:.5em}
+.mock{font-size:.77em}
+}
+
+.hero h1{font-size:min(4.42vw,8vh)}
+@media(max-aspect-ratio:1/1){
+.hero h1{font-size:min(8.3vw,5.1dvh)}
+}
+@media(max-height:680px) and (orientation:portrait){
+.steps article,.demo label{padding:.4em 0}
+.caption{padding:.45em .65em;margin-top:.6em}
+blockquote,.receipt,.mock{padding:.8em}
+.mock>.cake{height:10vh}
+.fields,.duo,#calc{gap:.45em}
+input{padding:.3em}
+h2{margin-bottom:1.6vh}
+article p{line-height:1.27}
+#results{padding:.45em .8em}
+#results>div{padding:.21em 0}
+}
+@media(min-width:650px) and (orientation:portrait){
+.duo{grid-template-columns:1fr 1fr}
+.demo{grid-template-columns:1fr 1fr;gap:1em}
+.mock>.cake{width:100%;height:auto}
+}
+
 </style><body class="dark">
 <div id="progress"></div>
-<header><img src="images/logo-white.png" alt="Outlier Synapse"><button id="full" aria-label="Toggle fullscreen" title="Fullscreen"></button></header>
+<header><img src="images/logo-white.png" alt="Outlier Synapse"><nav>
+<button id="menu" aria-label="Slide overview" title="Slide overview (O)"></button>
+<button id="notes" aria-label="Speaker notes in separate window" title="Speaker notes (N) · Share only this tab"></button>
+<button id="full" aria-label="Toggle fullscreen" title="Fullscreen"></button></nav></header>
 <main></main>
 <button id="prev" aria-label="Previous slide"></button>
 <button id="next" aria-label="Next slide"></button>
-<footer><b id="current"></b><span></span><output>20</output></footer>
+<footer><b id="current"></b><span></span><output></output></footer>
+<dialog><button id="close">Close</button><h3>Slide overview</h3><div id="jump"></div></dialog>
 <script>
 const $=s=>document.querySelector(s)
 const paths={
@@ -170,10 +302,6 @@ ig:'M8 3h8q5 0 5 5v8q0 5-5 5H8q-5 0-5-5V8q0-5 5-5M16 12a4 4 0 1 1-8 0 4 4 0 1 1 
 linkedin:'M4 9v11M4 4v.3M10 20V9m0 5c0-6 10-7 10 0v6'}
 const svg=k=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[k]}"/></svg>`
 for(const k of ['full','prev','next']) $('#'+k).innerHTML=svg(k)
-const slides=[]
-function add(title,body,cls=''){
- slides.push(`<section class="${cls}"><div class="content">${title?'<h2>'+title+'</h2>':''}${body}</div></section>`)
-}
 const pad=n=>String(n).padStart(2,'0')
 function card(name,desc='',before='',cls=''){
  return `<article class="${cls}">${before}<div><h3>${name}</h3>${desc?'<p>'+desc+'</p>':''}</div></article>`
@@ -181,84 +309,150 @@ function card(name,desc='',before='',cls=''){
 const icon=k=>'<span class="icon">'+svg(k)+'</span>'
 const num=i=>'<span class="num">'+pad(i+1)+'</span>'
 const grid=items=>'<div class="grid">'+items.map(([k,n,d])=>card(n,d,k?icon(k):'')).join('')+'</div>'
-const rows=(items,cls='grid two',mark)=>`<div class="${cls}">${items.map((n,i)=>card(n,'',mark?icon(mark):num(i),'row')).join('')}</div>`
-add('',`<h1>Meta Ads<br>for <strong>Beginners</strong></h1>
-<p>Your Step-by-Step Guide to<br>Facebook &amp; Instagram Advertising</p>
-<div class="speaker"><div><b>By Vineeth Ganji</b><small>Founder, Outlier Synapse</small></div></div>`,'hero')
-add('',`<div class="split"><img src="images/headshot.png" alt="Vineeth Ganji"><div><span class="tag">About me</span><h2>Vineeth Ganji</h2><h3>Founder of Outlier Synapse</h3><div class="list">
-<article>I worked at top marketing agencies and ran ads for Shark Tank brands.</article>
-<article>I led operations and growth in investment banking.</article>
-<article>Today, I build growth systems through Outlier Synapse.</article></div></div></div>`)
-add('Today’s agenda',rows(['Why social media matters','How Meta Ads work','Campaigns, funnels and targeting','Common mistakes and best practices','Live demo and free tools','Your 7-day action plan']))
-add('Why social media matters in India',`<div class="grid stats">${[['500M+','Social media users','34.1% of the population'],['806M','Internet users','55.3% of the population'],['92%','Of businesses on Meta','Micro, small or medium enterprises (MSMEs)']].map(([n,t,d])=>card(t,d,'<b>'+n+'</b>')).join('')}</div>`)
-add('What are Meta Ads?',`<p>Meta Ads are paid ads on Facebook, Instagram, Messenger and the Audience Network.</p>
-<table><tr><th></th><th>Organic posts</th><th>Paid ads</th></tr>
-<tr><th>Cost</th><td>Free</td><td>You set a budget</td></tr><tr><th>Speed</th><td>Slow growth</td><td>Instant reach</td></tr>
-<tr><th>Audience</th><td>Limited reach</td><td>Target specific people</td></tr><tr><th>Scale</th><td>Depends on sharing</td><td>Grow with your budget</td></tr></table>`)
+const slides=[]
+const groups=['Welcome','Visibility & sales','Meta Ads','Your customer','Ad economics','First campaign','Next steps']
+let group=0
+function add(title,body,note,cls=''){
+ slides.push({title,body,note,cls,group})
+}
+const line=(key,txt)=>'<div class="caption">'+svg(key)+txt+'</div>'
+const duo=(a,b)=>'<div class="duo"><div>'+a+'</div><div>'+b+'</div></div>'
+const lead=s=>'<div class="lead">'+s+'</div>'
+const quote=s=>'<blockquote>'+s+'</blockquote>'
+const external=(u,s)=>'<a target="_blank" rel="noopener" href="'+u+'">'+s+'</a>'
+const table=(...rows)=>'<table>'+rows.map((r,i)=>'<tr>'+r.split('|').map(s=>i?'<td>'+s+'</td>':'<th>'+s+'</th>').join('')+'</tr>').join('')+'</table>'
+const steps=(...items)=>'<div class="steps">'+items.map((s,i)=>card(...s.split('|'),num(i),'row')).join('')+'</div>'
+const pairs=(...items)=>'<div class="grid two">'+items.map((s,i)=>card(...s.split('|'),num(i),'row')).join('')+'</div>'
+const cake=(color='#ffab97',bg='#ffe5d9')=>'<svg class="cake" viewBox="0 0 300 205" aria-hidden="true"><rect width="300" height="205" fill="'+bg+'"/><circle cx="151" cy="110" r="91" fill="#fff" opacity=".45"/><path fill="none" stroke="#ba7d54" stroke-width="3" d="M40 42l6 9m13 72-10 4M242 46l10-6m-12 67 7 8M77 25l-3 9m139 1-6 8"/><ellipse cx="150" cy="171" rx="104" ry="17" fill="#5c3227" opacity=".16"/><ellipse cx="150" cy="165" rx="102" ry="15" fill="white"/><path fill="'+color+'" d="M70 86h160v69c0 22-160 22-160 0z"/><path d="M70 129q80 22 160 0" stroke="#fff6dd" stroke-width="9" fill="none"/><path fill="#67362b" d="M70 85h160v24q-7 18-15 0t-18 4t-22-2t-22 4v8q-9 20-17-2v-10q-11-12-20 1t-19-4t-14 0t-13-1z"/><ellipse cx="150" cy="85" rx="80" ry="18" fill="#894935"/><path stroke="#29765d" stroke-width="3" d="M102 81q0-14 10-23m83 22q-3-14 10-23" fill="none"/><g fill="#df4144"><circle cx="102" cy="81" r="10"/><circle cx="195" cy="81" r="10"/></g><path stroke="#83bffa" stroke-width="9" d="M150 88V48"/><path fill="#f29821" d="M151 45q-17-4 0-26 17 21 0 26"/></svg>'
+const profile='<div class="mock"><b>Sunday Crumb</b><small>Hyderabad · Custom cakes</small><p>Birthday cakes for 6–20 people<br>Pickup in Jubilee Hills · Order two days ahead</p><div class="fake">Message on WhatsApp</div><div class="gallery">'+cake()+cake('#c58d65','#fff0bb')+cake('#ed8096','#cde9fd')+'</div><small>Menu &nbsp; • &nbsp; Reviews &nbsp; • &nbsp; How to order</small></div>'
+const ad='<div class="mock"><b>Sunday Crumb</b><small>Sponsored · Hyderabad</small><p>Birthday this weekend? Choose a cake that fits your guest list. See past orders in our highlights.</p>'+cake()+'<div class="fake">Send WhatsApp message &nbsp; ↗</div></div>'
+add('Grow Your Business with Social Media & Meta Ads','<h1>Grow Your Business<br>with Social Media<br><strong>&amp; Meta Ads</strong></h1><p>A beginner’s guide to attracting customers,<br>generating enquiries and increasing sales.</p><div class="speaker"><div><b>By Vineeth Ganji</b><small>Founder, Outlier Synapse</small></div></div>','Welcome everyone. Share only the presentation tab if using notes. Allow 10 minutes for slides 1–4.','hero')
+add('Meet Vineeth Ganji','<div class="split"><img src="images/headshot.png" alt="Vineeth Ganji"><div><span class="tag">Your host</span><h2>Vineeth Ganji</h2><h3>Founder of Outlier Synapse</h3><div class="list"><article>I worked at top marketing agencies and ran ads for Shark Tank brands.</article><article>I led operations and growth in investment banking.</article><article>Today, I build growth systems through Outlier Synapse.</article></div></div></div>','Share a short example of a business decision that changed when you looked at actual orders.','host')
+add('How did your last customer find you?',duo(quote('“A neighbour saw my cake on a friend’s WhatsApp Status.”'),steps('Your business|What do you sell, and where?','Your customers|Who sent you the last enquiry?','Your experience|Have you posted or run an ad before?'))+line('chat','In the chat · Tell us your business and one way customers find you.'),'Give everyone 45 seconds. Pick two contrasting businesses and return to them during the audience exercise.')
+add('What you’ll be able to do',steps('Get discovered|Turn a social profile into a place to shop.','Understand Meta Ads|Recognize a paid post and choose a goal.','Find buyers online|Use clues from real customers.','Read ad results|Work out what a new customer costs.','Build your first ad|Draft a WhatsApp campaign and plan your next week.'),'Preview the five parts. Ask participants to keep a pen handy and choose one product to work on.')
+group=1
+add('From the high street to the feed',table('Business need|In your neighbourhood|On social media','Discovery|A sign outside the shop|A Reel someone shares','Trust|A friend recommends you|A customer posts a review','An offer|A printed leaflet|A post with a price and deadline','An enquiry|A walk-in question|A WhatsApp message','Measurement|Ask at the counter|Record messages and orders')+line('voice','Meet Sunday Crumb, our fictional Hyderabad bakery. It needs more weekend orders.'),'Allow 25 minutes for slides 5–12. Ask where a customer can find the bakery after closing time.')
+add('How big is the online audience?', '<div class="grid stats">'+card('Internet users','About 70% of India’s population.','<b>103 cr</b>')+card('Social media identities','Accounts may overlap. One person can have several.','<b>50 cr</b>')+card('Relative to population','Social media identities as a share of India’s population.','<b>34.1%</b>')+'</div>'+line('traffic','For a bakery, the useful audience is people who can collect a cake or receive delivery.')+external('https://datareportal.com/reports/digital-2026-india','Source · DataReportal, Digital 2026 India · October 2025 estimates ↗'),'One crore is ten million. National figures show scale. Ask how far a fresh cake can travel before quality suffers.')
+add('Your profile is your shop window',duo(profile,steps('Make the offer clear|Use a recognizable photo, business name and product description.','Show what buyers need|Add prices, delivery areas, lead times and genuine reviews.','Give one next step|Test the message button from another phone.'))+line('app','Profile check · Can a stranger tell what you sell, where you serve and how to order?'),'Invite people to open their profile for 30 seconds and write down one missing detail.')
+add('How a Reel becomes a repeat order',pairs('Discovery|A friend shares a cake decorating Reel.','Interest|Meera checks the flavours and prices.','Trust|She sees photos from previous parties.','Enquiry|“Can I pick up a cake on Saturday?”','Purchase|She confirms the design and pays.','Repeat order|She saves the number for the next birthday.')+line('chat','Where might Meera give up if the price or pickup location is missing?'),'Ask participants to identify a place where their own buyers get stuck. The journey can happen in minutes or take several visits.')
+add('What does growth look like?',table('Goal|What to try|What to count','Visibility|Tag the neighbourhood in a Reel|People reached','Credibility|Share a customer story with permission|Review mentions in enquiries','Engagement|Ask followers to vote on flavours|Replies and votes','Sales|Offer a weekend pickup slot|Confirmed orders','Scale|Test one new delivery area|Profit after delivery costs')+line('chart','Choose one number to improve this week. Which one would change a business decision?'),'Explain how a post with 10 replies and three orders can outperform one with 500 likes and no orders.')
+add('Six posts you can make this week',grid([['book','Teach','“How much cake do I need for 12 guests?”'],['grid','Show your product','Show three designs with sizes and prices.'],['app','Go behind the scenes','Film the final icing swirl.'],['chat','Share a review','Ask permission to share a buyer’s photo and words.'],['date','Make an offer','List remaining Saturday pickup slots.'],['voice','Answer a question','Explain how early to place a custom order.']])+line('pen','Start with the last question someone asked you on WhatsApp.'),'Ask for one question in chat. Turn it into a 15-second video idea for a participant.')
+add('When is it time to expand?',duo(steps('Start with walk-ins|Find the products people reorder.','Take orders online|Post the menu and confirm pickup on WhatsApp.','Try a new area|Advertise one delivery slot in a nearby locality.','Expand carefully|Add routes only if the team can fulfil orders profitably.'),'<div class="receipt"><b>One extra delivery</b>'+table('Cake price|₹800','Baking and packing|− ₹450','Delivery|− ₹100','Ads per order|− ₹150')+'<strong>₹100 left</strong><small>Example before rent, salaries and other fixed costs.</small></div>')+line('money','If delivery rises to ₹220, each extra order loses ₹20 before fixed costs.'),'Ask what happens if the bakery accepts more orders than it can bake. For a boutique, discuss shipping and returns.')
+add('Posting for free or paying for reach?',duo(card('Organic post','Share a cake Reel without paying for distribution. Followers can share it and new people may discover it.',icon('app')),card('Paid ad','Set a budget to reach potential customers near the bakery and invite WhatsApp messages.',icon('voice')))+quote('You can run an ad before you have thousands of followers. Make sure new visitors can trust your profile.'),'Ask which posts already generate useful questions. Start with an offer customers understand.')
+group=2
+add('Where does Meta fit in?',grid([['grid','Facebook','A Page for local updates, posts and ads.'],['ig','Instagram','Show products through Reels, Stories and photos.'],['chat','Messenger','Answer questions in Facebook chats.'],['app','WhatsApp Business','Discuss sizes, prices and pickup times.']]).replace('class="grid"','class="grid two"')+line('traffic','One path · Instagram ad → WhatsApp chat → confirmed pickup.'),'Allow 15 minutes for slides 13–17. Meta owns these services. Distinguish where the ad appears from where the conversation happens.')
+add('How do you spot a paid ad?',duo(ad,steps('Business name and label|“Sponsored” tells you the business paid to reach people.','Ad copy|The words describe a situation and an offer.','Creative|The photo or video shows what you sell.','Call to action (CTA)|The button tells people what to do next.')),'Ask the room to find the label and button before you explain them. This is an illustrated example of an Instagram feed ad.')
+add('How does Meta choose an ad?',steps('You choose a result|Tell Meta you want more conversations.','You set limits|Choose the service area, budget and dates.','Ads compete for space|Meta weighs the bid, likely response and ad quality in an auction.','People see the ad|Someone can scroll past, tap or message the bakery.','You check the outcome|Compare messages with actual paid orders.')+line('tune','A larger bid alone does not guarantee an order or even win the auction.'),'Explain a bid as the amount a system offers for an outcome. Delivery changes with competition. Never promise a result.')
+add('Boost a post or use Ads Manager?',table('Decision|Boost a post|Ads Manager','Where to start|An existing post|A new ad or an existing post','Good for|Quick promotion|A planned campaign','Controls|A simpler set of options|More goals, placements and tests','Reporting|Quick performance summary|Detailed comparisons')+line('money','Both spend money. For our bakery, we’ll use Ads Manager to track conversations.'),'Ask who has tapped Boost before. Ask what result they were buying and what they checked afterwards.')
+add('Choose the action you want',grid([['voice','Awareness','Introduce a restaurant to more local people.'],['traffic','Traffic','Bring readers to a product page.'],['chat','Engagement','Start WhatsApp conversations for cake orders.'],['leads','Leads','Collect enquiries for a tuition centre.'],['sales','Sales','Encourage purchases on a clothing website.'],['app','App promotion','Encourage people to install or use an app.']])+line('check','A lead is someone who expresses interest. A sale happens when they buy.'),'Ask the group to choose a goal for a salon booking enquiry. A messaging goal can be available under multiple objectives.')
+
+group=3
+add('Who needs your product today?',duo(quote('“I need an eggless cake for 12 people by Saturday. Can I collect it after work?”'),steps('Who and where?|An adult planning a party near Jubilee Hills.','What matters?|Size, ingredients, budget and pickup time.','What could stop the order?|Unclear prices or a slow reply.','What would help?|A size guide, a clear quote and a confirmed slot.'))+line('pen','Write down a buying situation. Add age or interests only when they genuinely matter.'),'Allow 15 minutes for slides 18–21. Explain that a customer profile is a hypothesis to check against conversations.')
+add('Where can you find clues online?',table('Business|Potential buyer|Where to look','Bakery|Party organiser|Cake size questions in messages','Boutique|Wedding guest|Comments about fit on outfit Reels','Gym|Nearby beginner|Trial class queries in local groups','Tuition centre|Parent choosing a course|Questions on the centre’s Page','Interior designer|Homeowner renovating|Saves and replies on room tours')+line('book','Review your last ten enquiries. Which need, location or objection comes up repeatedly?'),'Show how to use your own inbox, public discussions and Instagram Insights. Respect group rules. Look for patterns without collecting personal details.')
+add('Four ways to reach people',pairs('Core audience|Choose an area and available details such as interests. Start with where you can deliver.','Custom audience|Reconnect with past visitors or people who engaged with your Instagram account.','Lookalike audience|Ask Meta to find people similar to an eligible group of customers.','Advantage+ audience|Give Meta suggestions. It can look beyond them while respecting audience controls.')+line('tune','Keep delivery limits in location controls. Use customer data only with permission.'),'Availability varies by campaign. Explain that interests are clues. For a new bakery, start locally before building retargeting audiences.')
+add('Describe your next customer',lead('Take 60 seconds. Fill in the blanks for one product.')+quote('I help <em>who</em> in <em>which area</em> get <em>what result</em>. They can <em>take this step</em> today.')+'<p>“I help families in Jubilee Hills plan birthday parties. They can message me today for a cake size and price.”</p>'+line('chat','Share your sentence in the chat. Which post could bring that person to you?'),'Give a full minute. Invite two owners to share. Ask what evidence supports each description.')
+group=4
 const fork='<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M50 0V20M24.5 40V20H75.5V40" fill="none" stroke="#77aafa" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>'
-const branch='<div>'+card('Ad set','Audience, budget and placements')+fork+'<div class="branches">'+card('Ad','Creative').repeat(2)+'</div></div>'
-add('Campaign structure','<div class="tree">'+card('Campaign','Objective')+fork+'<div class="branches">'+branch.repeat(2)+'</div></div>')
-add('Campaign objectives',grid([
- ['sales','Sales','Get more purchases.'],['leads','Leads','Collect enquiries and contact details.'],['traffic','Traffic','Bring people to your website.'],
- ['chat','Engagement','Get comments, shares or messages.'],['voice','Awareness','Introduce your brand to more people.'],['app','App promotion','Get people to install or use your app.']]))
-add('The marketing funnel',`<div class="funnel"><div><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path fill="#1f6feb" d="M0 0H100L88 32H12Z"/><path fill="#1452b0" d="M13 34H87L75 66H25Z"/><path fill="#0b3069" d="M26 68H74L63 100H37Z"/></svg>
-<b style="top:16%">TOFU</b><b style="top:50%">MOFU</b><b style="top:84%">BOFU</b></div><div class="list">
-${card('Top of funnel · Awareness','Reach a broad audience with 20–30% of your budget.')}
-${card('Middle of funnel · Consideration','Use 20–30% to reach people who engaged with your content.')}
-${card('Bottom of funnel · Conversion','Use the remaining budget to retarget website visitors and people who left items in their cart.')}</div></div>`)
-add('Audience targeting',`<div class="split">${rows(['Who is your customer?','Where are they?','What do they like?','What do they do online?'],'list')}<div class="list">${card('Core','Choose people by demographics and interests.')+card('Custom','Use your own data to reach existing customers or visitors.')+card('Lookalike','Find people similar to your customers.')}</div></div>`)
-add('Campaign settings',grid([
- ['money','Budget','Set a daily amount or a total for the campaign’s lifetime.'],['date','Schedule','Choose start and end dates.'],['grid','Placements','Let Meta choose where ads appear or pick manually.'],
- ['chart','Bidding','Highest volume is the default bid strategy.'],['tune','Optimization','Choose the result Meta should aim for.'],['clock','Attribution','Count results within 7 days of a click or 1 day of a view.']]))
-add('Ad terms glossary',grid([
- ['','CPM','Cost per 1,000 ad impressions.'],['','CPC','Cost per click.'],['','CTR','Click-through rate. The percentage of impressions that led to clicks.'],
- ['','CPA','Cost per action, such as a sale.'],['','ROAS','Return on ad spend. Revenue per rupee spent on ads.'],['','Impressions','Total times your ad appeared.'],
- ['','Reach','Number of people who saw your ad.'],['','Frequency','Average times each person saw your ad.'],['','Conversion rate','Percentage of visitors who took the desired action.']]))
-add('Why people lose money',rows(['No clear objective','Targeting the wrong audience','Weak visuals or ad copy','Running ads without testing','Ignoring the data','Sending traffic to poor landing pages'],'grid two','cross'),'red')
-add('Best practices',rows(['Start with a clear goal','Use Advantage+ targeting','Test 3–5 different ads','Design for mobile first','Track results with Meta Pixel','Start small and scale gradually'],'grid two','check'),'green')
-add('The perfect ad formula','<div class="flow">'+[['Hook','Stop the scroll.'],['Problem','Name the pain point.'],['Solution','Present your offer.'],['Proof','Show social proof.'],['CTA','Give one clear next step.']].map(([t,d],i)=>card(t,d,num(i))).join('')+'</div>')
-add('',icon('pause')+'<h2>Live Demo:<br>Meta Ads Manager Walkthrough</h2>','center')
-add('Free tools',grid([
- ['grid','Meta Business Suite','Manage Facebook and Instagram for free.'],['pen','Canva','Design ad visuals for free.'],['book','Meta Ad Library','See which ads competitors are running.'],
- ['chart','Google Analytics','Track results on your website.'],['chat','ChatGPT','Write and refine ad copy.'],['app','Meta Blueprint','Take free courses on Meta Ads.']]))
-add('Pro tips',rows(['Start with ₹300–500 per day','Use video when possible','Retarget website visitors','Test one variable at a time','Check ads daily in the first week','Use WhatsApp ads in India','Apply what works in the Ad Library','Prioritize creative over audience tweaks']))
-add('The future of Meta Ads',rows(['AI is getting better at finding the right audience.','Ad costs in India are still affordable.','Starting early can give you an advantage in your niche.','Video and Reels are growing fast.','WhatsApp is becoming more closely integrated with Meta Ads.'],'list'))
-add('Your 7-day action plan','<div class="plan">'+['Set up Meta Business Suite','Create a Facebook Page','Install Meta Pixel','Study competitors in the Ad Library','Create your first campaign','Monitor and learn','Review and optimize'].map((s,i)=>card(s,'','<span class="tag">Day '+(i+1)+'</span>')).join('')+'</div>')
-add('',`<h1>Let’s Build Your<br><strong>Growth Engine</strong></h1><p>Connect with me</p><div class="links">
-<a href="https://instagram.com/vineeth_ganji" target="_blank" rel="noopener" aria-label="Instagram @vineeth_ganji">${svg('ig')} @vineeth_ganji</a>
-<a href="https://linkedin.com/in/vineeth-ganji" target="_blank" rel="noopener" aria-label="LinkedIn Vineeth Ganji">${svg('linkedin')} Vineeth Ganji</a></div>`,'center end')
-$('main').innerHTML=slides.join('')
+const branch=place=>'<div>'+card('Ad set · '+place,'Local audience and placements')+fork+'<div class="branches">'+card('Ad 1','Cake photo')+card('Ad 2','Icing video')+'</div></div>'
+add('One campaign, three levels','<div class="tree">'+card('Campaign','Goal · WhatsApp enquiries')+fork+'<div class="branches">'+branch('Jubilee Hills')+branch('Banjara Hills')+'</div></div>'+line('grid','Campaign = goal. Ad set = who and where. Ad = what people see. Budget can sit at campaign or ad set level.'),'Allow 20 minutes for slides 22–26. The diagram illustrates two areas. Use just one ad set for the small demo budget. Placements are spaces such as Feed or Reels.')
+add('From awareness to purchase','<div class="funnel"><div><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path fill="#1f6feb" d="M0 0H100L88 32H12Z"/><path fill="#1452b0" d="M13 34H87L75 66H25Z"/><path fill="#0b3069" d="M26 68H74L63 100H37Z"/></svg><b style="top:16%">TOFU</b><b style="top:50%">MOFU</b><b style="top:84%">BOFU</b></div><div class="list">'+card('Awareness · Top','New people see a short cake decorating video.')+card('Consideration · Middle','Interested buyers check the menu, prices and reviews.')+card('Conversion · Bottom','A buyer confirms the pickup date and pays.')+'</div></div>'+line('traffic','Retargeting means showing another ad to people who already interacted with you.'),'TOFU, MOFU and BOFU mean top, middle and bottom of the funnel. Ask what a customer needs at each stage.')
+add('What can ₹300 a day buy?',duo('<div class="receipt"><b>Example test budget</b><div class="big">₹2,100</div>₹300 × 7 days<p>Before applicable taxes. No guaranteed orders.</p></div>',steps('Daily budget|An average daily amount. Spending on individual days can vary.','Lifetime budget|A total ad budget for the scheduled period.','Before spending more|Check the cost per paid order and whether you can fulfil more orders.'))+line('money','Pick an amount you can afford to test. Check the minimum and the dates shown in your account.'),'Ask what participants can afford to spend learning. Use a total budget and end date for the example if available.')
+add('Read an ad report in plain English','<div class="terms">'+[
+['Reach','People who saw it','10,000'],['Impressions','Times it appeared','15,000'],['Frequency','Views per person','1.5'],['Clicks','Link taps','200'],['CTR','Click-through rate','1.33%'],['CPC','Cost per click','₹5'],['CPM','Cost per 1,000 impressions','₹66.67'],['CPL','Cost per enquiry','₹50'],['CPA','Cost per action (order)','₹200'],['ROAS','Return on ad spend','4×']].map(([t,d,v])=>'<div><b>'+t+'</b><strong>'+v+'</strong><small>'+d+'</small></div>').join('')+'</div>'+line('chart','CTR = clicks ÷ impressions × 100. ROAS = revenue ÷ ad spend. ₹1,000 spent → 200 clicks → 20 enquiries → 5 orders worth ₹4,000.'),'Walk through one row at a time. CTR is click-through rate. CPM is cost per thousand impressions. CPL is cost per lead. CPA is cost per action. ROAS is return on ad spend. Use the same link click definition for CTR and CPC.')
+const inputs=[['Ad spend (₹)',1000],['People reached',10000],['Link clicks',200],['Enquiries',20],['Paid orders',5],['Price per order (₹)',800],['Making & delivery cost per order (₹)',500]]
+add('Did the ad make money?','<form id="calc"><div class="fields">'+inputs.map(([s,v],i)=>'<label>'+s+'<input type="number" min="0" max="100000000" step="'+([1,2,3,4].includes(i)?1:'any')+'" required value="'+v+'"></label>').join('')+'<button type="reset">Reset example</button></div><div id="results" aria-live="polite"></div></form>'+line('money','Try changing the cost per order to ₹650. Include ingredients, packaging and delivery. Fixed costs still come out later.'),'Ask whether 4× ROAS guarantees profit. With ₹500 cost, ₹500 remains. At ₹650, the campaign loses ₹250 even with the same revenue. In this example every order comes from a different buyer.')
+group=5
+add('Before you open Ads Manager',duo('<h3>For this WhatsApp demo</h3>'+steps('Account access|A Facebook login with permission to use the Page and ad account.','WhatsApp Business|Connect the bakery number to the Page and test it.','Offer and payment|Prepare a photo, price and reply. Check billing before launch.'),'<h3>When you need them</h3>'+steps('Instagram professional account|Connect it to advertise under your Instagram identity.','Meta Business Suite|Use it to manage posts and messages together.','Website and Meta Pixel|Use the Pixel to measure website actions with appropriate consent.'))+line('app','A conversation can start directly in WhatsApp without a website.'),'Allow 25 minutes for slides 27–30. Check access ahead of time. Never show payment details, personal messages or customer data on screen.')
+add('Write an ad that earns a reply',duo(steps('Hook|“Birthday this weekend?”','Problem|Choosing the right cake size is hard.','Solution|Match the cake to the guest list.','Proof|Show real past orders with permission.','Call to action|Ask for the date and number of guests.'),ad)+line('pen','Keep the product visible on a phone. Try one photo and one short video.'),'Ask the room to rewrite the opening for a boutique. Never invent reviews. Show a real example only if permitted.')
+add('Live demo · A WhatsApp ad','<div class="demo">'+['Open Ads Manager','Select Create','Choose Engagement','Conversion location → Messaging apps → WhatsApp','Set budget and end date','Choose a service area','Check placements','Add a photo or video','Write the copy and message prompt','Preview and review before publishing'].map((s,i)=>'<label><input type="checkbox">'+pad(i+1)+' · '+s+'</label>').join('')+'</div>'+line('pause','Stop at preview. Publishing can start spending after approval.')+external('https://adsmanager.facebook.com/','Open Ads Manager ↗'),'Reserve 15 minutes. Use a demo account. See https://business-auth.facebook.com/business/learn/lessons/whatsapp-business-strategy-lesson Choose conversations as the performance goal if offered. Budget may appear at campaign or ad set level. Confirm the number and preview the greeting. Labels vary. Leave this as a draft.')
+add('What would you change first?',table('Common mistake|A better next step','Chasing likes|Count useful enquiries and orders.','Blurry product image|Preview the ad on a small screen.','Testing everything at once|Change just the photo or the headline.','Sending people to a broken link|Try the customer journey yourself.','Leaving chats unanswered|Prepare a reply with price and availability.','Raising spend too soon|Check margin and fulfilment capacity first.')+line('chat','If 20 people message but nobody buys, what would you check before buying more ads?'),'Ask about lead quality, response time, price and pickup availability. Separate the ad problem from the sales conversation.','compare')
+group=6
+add('Tools to keep handy','<div class="grid tools">'+[
+['grid','Meta Business Suite','Schedule posts and answer messages.','https://business.facebook.com/'],['book','Meta Ad Library','Study active competitor ads.','https://www.facebook.com/ads/library/'],['pen','Canva','Design a menu or a post.','https://www.canva.com/'],['chat','ChatGPT','Draft three opening lines.','https://chatgpt.com/'],['app','Meta Blueprint','Learn ad setup step by step.','https://www.facebook.com/business/learn'],['chart','Google Analytics','Track website visits and actions.','https://analytics.google.com/']].map(([k,n,d,u])=>external(u,icon(k)+'<h3>'+n+' ↗</h3><p>'+d+'</p>')).join('')+'</div>'+line('book','Start with free features. A competitor’s ad shows the message, not its sales results.'),'Allow 10 minutes for slides 31–33. Show one Ad Library example. Ask what the offer is and what action it requests.')
+add('Your first seven days','<div class="plan">'+['Check your Page, contact details and Business Suite','Review ten enquiries and choose one buyer','Study three ads in the Ad Library','Create one photo and one video','Draft the ad and test the message button','Launch only if ready. Log spend and replies','Review orders and costs. Choose one thing to test next.'].map((s,i)=>card(s,'','<span class="tag">Day '+(i+1)+'</span>')).join('')+'</div>'+line('date','A week is a starting point. If you have little data, keep learning before you scale.'),'Ask everyone to pick one action and put it on their calendar. A draft is a useful outcome for anyone without billing set up.')
+add('Questions & answers','<h1>What would you like<br>to <strong>try first?</strong></h1><p>Q&amp;A · Connect with Vineeth Ganji</p><div class="links">'+external('https://instagram.com/vineeth_ganji','<svg aria-hidden="true" shape-rendering="crispEdges" viewBox="0 0 37 37"><path d="M4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM14 4h1v1h-1zM15 4h1v1h-1zM16 4h1v1h-1zM19 4h1v1h-1zM20 4h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM28 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM21 5h1v1h-1zM24 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM29 6h1v1h-1zM30 6h1v1h-1zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM12 7h1v1h-1zM13 7h1v1h-1zM16 7h1v1h-1zM21 7h1v1h-1zM23 7h1v1h-1zM26 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM30 7h1v1h-1zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM18 8h1v1h-1zM19 8h1v1h-1zM21 8h1v1h-1zM22 8h1v1h-1zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM29 8h1v1h-1zM30 8h1v1h-1zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM14 9h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM22 9h1v1h-1zM24 9h1v1h-1zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM29 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM12 11h1v1h-1zM15 11h1v1h-1zM16 11h1v1h-1zM17 11h1v1h-1zM19 11h1v1h-1zM24 11h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM14 12h1v1h-1zM16 12h1v1h-1zM18 12h1v1h-1zM21 12h1v1h-1zM23 12h1v1h-1zM26 12h1v1h-1zM27 12h1v1h-1zM28 12h1v1h-1zM29 12h1v1h-1zM30 12h1v1h-1zM5 13h1v1h-1zM6 13h1v1h-1zM7 13h1v1h-1zM9 13h1v1h-1zM12 13h1v1h-1zM13 13h1v1h-1zM20 13h1v1h-1zM21 13h1v1h-1zM22 13h1v1h-1zM23 13h1v1h-1zM24 13h1v1h-1zM25 13h1v1h-1zM26 13h1v1h-1zM27 13h1v1h-1zM28 13h1v1h-1zM32 13h1v1h-1zM5 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM19 14h1v1h-1zM21 14h1v1h-1zM24 14h1v1h-1zM25 14h1v1h-1zM28 14h1v1h-1zM6 15h1v1h-1zM7 15h1v1h-1zM14 15h1v1h-1zM18 15h1v1h-1zM22 15h1v1h-1zM23 15h1v1h-1zM24 15h1v1h-1zM27 15h1v1h-1zM28 15h1v1h-1zM29 15h1v1h-1zM31 15h1v1h-1zM4 16h1v1h-1zM6 16h1v1h-1zM9 16h1v1h-1zM10 16h1v1h-1zM11 16h1v1h-1zM12 16h1v1h-1zM15 16h1v1h-1zM21 16h1v1h-1zM23 16h1v1h-1zM27 16h1v1h-1zM29 16h1v1h-1zM30 16h1v1h-1zM7 17h1v1h-1zM8 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM13 17h1v1h-1zM16 17h1v1h-1zM17 17h1v1h-1zM18 17h1v1h-1zM20 17h1v1h-1zM22 17h1v1h-1zM23 17h1v1h-1zM24 17h1v1h-1zM25 17h1v1h-1zM26 17h1v1h-1zM27 17h1v1h-1zM28 17h1v1h-1zM32 17h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM7 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM12 18h1v1h-1zM14 18h1v1h-1zM16 18h1v1h-1zM17 18h1v1h-1zM18 18h1v1h-1zM19 18h1v1h-1zM24 18h1v1h-1zM27 18h1v1h-1zM29 18h1v1h-1zM30 18h1v1h-1zM5 19h1v1h-1zM6 19h1v1h-1zM12 19h1v1h-1zM13 19h1v1h-1zM16 19h1v1h-1zM17 19h1v1h-1zM20 19h1v1h-1zM23 19h1v1h-1zM26 19h1v1h-1zM28 19h1v1h-1zM31 19h1v1h-1zM5 20h1v1h-1zM7 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM14 20h1v1h-1zM16 20h1v1h-1zM18 20h1v1h-1zM21 20h1v1h-1zM27 20h1v1h-1zM29 20h1v1h-1zM30 20h1v1h-1zM4 21h1v1h-1zM5 21h1v1h-1zM6 21h1v1h-1zM7 21h1v1h-1zM9 21h1v1h-1zM12 21h1v1h-1zM15 21h1v1h-1zM20 21h1v1h-1zM22 21h1v1h-1zM23 21h1v1h-1zM24 21h1v1h-1zM26 21h1v1h-1zM27 21h1v1h-1zM28 21h1v1h-1zM30 21h1v1h-1zM32 21h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM19 22h1v1h-1zM20 22h1v1h-1zM25 22h1v1h-1zM30 22h1v1h-1zM4 23h1v1h-1zM7 23h1v1h-1zM11 23h1v1h-1zM13 23h1v1h-1zM16 23h1v1h-1zM18 23h1v1h-1zM19 23h1v1h-1zM23 23h1v1h-1zM24 23h1v1h-1zM25 23h1v1h-1zM26 23h1v1h-1zM27 23h1v1h-1zM31 23h1v1h-1zM4 24h1v1h-1zM7 24h1v1h-1zM8 24h1v1h-1zM10 24h1v1h-1zM15 24h1v1h-1zM19 24h1v1h-1zM21 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM30 24h1v1h-1zM31 24h1v1h-1zM32 24h1v1h-1zM12 25h1v1h-1zM14 25h1v1h-1zM15 25h1v1h-1zM17 25h1v1h-1zM18 25h1v1h-1zM20 25h1v1h-1zM24 25h1v1h-1zM28 25h1v1h-1zM29 25h1v1h-1zM30 25h1v1h-1zM31 25h1v1h-1zM32 25h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM6 26h1v1h-1zM7 26h1v1h-1zM8 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM13 26h1v1h-1zM16 26h1v1h-1zM17 26h1v1h-1zM18 26h1v1h-1zM19 26h1v1h-1zM20 26h1v1h-1zM23 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM29 26h1v1h-1zM30 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM12 27h1v1h-1zM14 27h1v1h-1zM15 27h1v1h-1zM16 27h1v1h-1zM17 27h1v1h-1zM20 27h1v1h-1zM22 27h1v1h-1zM24 27h1v1h-1zM28 27h1v1h-1zM32 27h1v1h-1zM4 28h1v1h-1zM6 28h1v1h-1zM7 28h1v1h-1zM8 28h1v1h-1zM10 28h1v1h-1zM12 28h1v1h-1zM14 28h1v1h-1zM18 28h1v1h-1zM19 28h1v1h-1zM21 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1zM30 28h1v1h-1zM31 28h1v1h-1zM4 29h1v1h-1zM6 29h1v1h-1zM7 29h1v1h-1zM8 29h1v1h-1zM10 29h1v1h-1zM12 29h1v1h-1zM13 29h1v1h-1zM17 29h1v1h-1zM20 29h1v1h-1zM21 29h1v1h-1zM22 29h1v1h-1zM23 29h1v1h-1zM29 29h1v1h-1zM30 29h1v1h-1zM31 29h1v1h-1zM32 29h1v1h-1zM4 30h1v1h-1zM6 30h1v1h-1zM7 30h1v1h-1zM8 30h1v1h-1zM10 30h1v1h-1zM12 30h1v1h-1zM14 30h1v1h-1zM16 30h1v1h-1zM17 30h1v1h-1zM18 30h1v1h-1zM19 30h1v1h-1zM20 30h1v1h-1zM22 30h1v1h-1zM23 30h1v1h-1zM24 30h1v1h-1zM25 30h1v1h-1zM26 30h1v1h-1zM27 30h1v1h-1zM28 30h1v1h-1zM29 30h1v1h-1zM30 30h1v1h-1zM31 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM14 31h1v1h-1zM15 31h1v1h-1zM20 31h1v1h-1zM22 31h1v1h-1zM24 31h1v1h-1zM25 31h1v1h-1zM27 31h1v1h-1zM28 31h1v1h-1zM29 31h1v1h-1zM31 31h1v1h-1zM4 32h1v1h-1zM5 32h1v1h-1zM6 32h1v1h-1zM7 32h1v1h-1zM8 32h1v1h-1zM9 32h1v1h-1zM10 32h1v1h-1zM12 32h1v1h-1zM14 32h1v1h-1zM17 32h1v1h-1zM20 32h1v1h-1zM23 32h1v1h-1zM30 32h1v1h-1z"/></svg><div>Instagram<small>@vineeth_ganji</small></div>')+external('https://linkedin.com/in/vineeth-ganji','<svg aria-hidden="true" shape-rendering="crispEdges" viewBox="0 0 37 37"><path d="M4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM13 4h1v1h-1zM15 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM28 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM19 5h1v1h-1zM21 5h1v1h-1zM24 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM15 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM22 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM29 6h1v1h-1zM30 6h1v1h-1zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM12 7h1v1h-1zM15 7h1v1h-1zM21 7h1v1h-1zM22 7h1v1h-1zM23 7h1v1h-1zM26 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM30 7h1v1h-1zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM15 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM20 8h1v1h-1zM21 8h1v1h-1zM22 8h1v1h-1zM23 8h1v1h-1zM24 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM29 8h1v1h-1zM30 8h1v1h-1zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM21 9h1v1h-1zM24 9h1v1h-1zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM29 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM14 11h1v1h-1zM16 11h1v1h-1zM17 11h1v1h-1zM20 11h1v1h-1zM23 11h1v1h-1zM24 11h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM13 12h1v1h-1zM18 12h1v1h-1zM21 12h1v1h-1zM23 12h1v1h-1zM26 12h1v1h-1zM27 12h1v1h-1zM28 12h1v1h-1zM29 12h1v1h-1zM30 12h1v1h-1zM4 13h1v1h-1zM5 13h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1zM15 13h1v1h-1zM20 13h1v1h-1zM23 13h1v1h-1zM25 13h1v1h-1zM26 13h1v1h-1zM27 13h1v1h-1zM28 13h1v1h-1zM32 13h1v1h-1zM4 14h1v1h-1zM8 14h1v1h-1zM10 14h1v1h-1zM13 14h1v1h-1zM16 14h1v1h-1zM19 14h1v1h-1zM20 14h1v1h-1zM21 14h1v1h-1zM24 14h1v1h-1zM27 14h1v1h-1zM4 15h1v1h-1zM5 15h1v1h-1zM7 15h1v1h-1zM8 15h1v1h-1zM12 15h1v1h-1zM13 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM16 15h1v1h-1zM18 15h1v1h-1zM19 15h1v1h-1zM22 15h1v1h-1zM24 15h1v1h-1zM29 15h1v1h-1zM31 15h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM7 16h1v1h-1zM10 16h1v1h-1zM11 16h1v1h-1zM15 16h1v1h-1zM19 16h1v1h-1zM21 16h1v1h-1zM23 16h1v1h-1zM29 16h1v1h-1zM30 16h1v1h-1zM4 17h1v1h-1zM6 17h1v1h-1zM7 17h1v1h-1zM9 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM16 17h1v1h-1zM17 17h1v1h-1zM18 17h1v1h-1zM20 17h1v1h-1zM21 17h1v1h-1zM22 17h1v1h-1zM23 17h1v1h-1zM24 17h1v1h-1zM25 17h1v1h-1zM26 17h1v1h-1zM27 17h1v1h-1zM28 17h1v1h-1zM32 17h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM13 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM17 18h1v1h-1zM18 18h1v1h-1zM19 18h1v1h-1zM20 18h1v1h-1zM22 18h1v1h-1zM24 18h1v1h-1zM29 18h1v1h-1zM30 18h1v1h-1zM5 19h1v1h-1zM6 19h1v1h-1zM7 19h1v1h-1zM8 19h1v1h-1zM11 19h1v1h-1zM17 19h1v1h-1zM20 19h1v1h-1zM23 19h1v1h-1zM24 19h1v1h-1zM25 19h1v1h-1zM27 19h1v1h-1zM31 19h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM11 20h1v1h-1zM12 20h1v1h-1zM14 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM21 20h1v1h-1zM23 20h1v1h-1zM29 20h1v1h-1zM30 20h1v1h-1zM4 21h1v1h-1zM5 21h1v1h-1zM6 21h1v1h-1zM7 21h1v1h-1zM8 21h1v1h-1zM9 21h1v1h-1zM12 21h1v1h-1zM13 21h1v1h-1zM16 21h1v1h-1zM20 21h1v1h-1zM21 21h1v1h-1zM22 21h1v1h-1zM23 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM27 21h1v1h-1zM28 21h1v1h-1zM30 21h1v1h-1zM32 21h1v1h-1zM4 22h1v1h-1zM7 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM15 22h1v1h-1zM19 22h1v1h-1zM20 22h1v1h-1zM21 22h1v1h-1zM24 22h1v1h-1zM25 22h1v1h-1zM26 22h1v1h-1zM27 22h1v1h-1zM28 22h1v1h-1zM30 22h1v1h-1zM4 23h1v1h-1zM7 23h1v1h-1zM12 23h1v1h-1zM14 23h1v1h-1zM15 23h1v1h-1zM18 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM22 23h1v1h-1zM23 23h1v1h-1zM31 23h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM13 24h1v1h-1zM21 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM30 24h1v1h-1zM31 24h1v1h-1zM32 24h1v1h-1zM12 25h1v1h-1zM13 25h1v1h-1zM14 25h1v1h-1zM15 25h1v1h-1zM17 25h1v1h-1zM18 25h1v1h-1zM22 25h1v1h-1zM24 25h1v1h-1zM28 25h1v1h-1zM29 25h1v1h-1zM30 25h1v1h-1zM31 25h1v1h-1zM32 25h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM6 26h1v1h-1zM7 26h1v1h-1zM8 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM13 26h1v1h-1zM14 26h1v1h-1zM15 26h1v1h-1zM17 26h1v1h-1zM18 26h1v1h-1zM19 26h1v1h-1zM23 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM29 26h1v1h-1zM30 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM12 27h1v1h-1zM14 27h1v1h-1zM15 27h1v1h-1zM16 27h1v1h-1zM17 27h1v1h-1zM19 27h1v1h-1zM23 27h1v1h-1zM24 27h1v1h-1zM28 27h1v1h-1zM4 28h1v1h-1zM6 28h1v1h-1zM7 28h1v1h-1zM8 28h1v1h-1zM10 28h1v1h-1zM12 28h1v1h-1zM14 28h1v1h-1zM15 28h1v1h-1zM18 28h1v1h-1zM21 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1zM30 28h1v1h-1zM4 29h1v1h-1zM6 29h1v1h-1zM7 29h1v1h-1zM8 29h1v1h-1zM10 29h1v1h-1zM12 29h1v1h-1zM14 29h1v1h-1zM16 29h1v1h-1zM20 29h1v1h-1zM22 29h1v1h-1zM24 29h1v1h-1zM29 29h1v1h-1zM30 29h1v1h-1zM31 29h1v1h-1zM32 29h1v1h-1zM4 30h1v1h-1zM6 30h1v1h-1zM7 30h1v1h-1zM8 30h1v1h-1zM10 30h1v1h-1zM12 30h1v1h-1zM14 30h1v1h-1zM16 30h1v1h-1zM17 30h1v1h-1zM18 30h1v1h-1zM19 30h1v1h-1zM23 30h1v1h-1zM24 30h1v1h-1zM25 30h1v1h-1zM26 30h1v1h-1zM27 30h1v1h-1zM28 30h1v1h-1zM29 30h1v1h-1zM30 30h1v1h-1zM31 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM13 31h1v1h-1zM14 31h1v1h-1zM15 31h1v1h-1zM16 31h1v1h-1zM19 31h1v1h-1zM20 31h1v1h-1zM24 31h1v1h-1zM26 31h1v1h-1zM28 31h1v1h-1zM29 31h1v1h-1zM31 31h1v1h-1zM4 32h1v1h-1zM5 32h1v1h-1zM6 32h1v1h-1zM7 32h1v1h-1zM8 32h1v1h-1zM9 32h1v1h-1zM10 32h1v1h-1zM12 32h1v1h-1zM15 32h1v1h-1zM16 32h1v1h-1zM18 32h1v1h-1zM19 32h1v1h-1zM20 32h1v1h-1zM21 32h1v1h-1zM25 32h1v1h-1zM26 32h1v1h-1zM27 32h1v1h-1zM30 32h1v1h-1z"/></svg><div>LinkedIn<small>Vineeth Ganji</small></div>')+'</div>','Keep five minutes for questions. Ask for the product, location and desired action before recommending a next step.','end center')
+
+$('main').innerHTML=slides.map(({title,body,cls,group},i)=>'<section class="'+cls+'"><div class="content">'+(['hero','host','end center'].includes(cls)?'':'<div class="kicker">'+svg(['chat','voice','app','leads','chart','pen','check'][group])+groups[group]+'</div><h2>'+title+'</h2>')+body+'</div></section>').join('')
 const deck=[...document.querySelectorAll('section')]
-let index=0
+const dialog=$('dialog')
+$('#menu').innerHTML=svg('grid')
+$('#notes').innerHTML=svg('book')
+$('footer output').textContent=deck.length
+$('#jump').innerHTML=slides.map((s,i)=>'<button value="'+i+'">'+pad(i+1)+' · '+s.title+'</button>').join('')
+$('#menu').onclick=()=>dialog.showModal()
+$('#close').onclick=()=>dialog.close()
+$('#jump').onclick=e=>{
+ if(e.target.tagName==='BUTTON'){dialog.close();show(+e.target.value)}
+}
+let index=0,notes
+function updateNotes(){
+ if(!notes||notes.closed)return
+ const s=slides[index]
+ notes.document.body.innerHTML='<small>'+pad(index+1)+' / '+slides.length+' · '+groups[s.group]+'</small><h2>'+s.title+'</h2><p>'+s.note+'</p><hr><small>Next · '+(slides[index+1]?.title||'End')+'</small>'
+}
+$('#notes').onclick=async()=>{
+ if(document.fullscreenElement)await document.exitFullscreen()
+ notes=window.open('','WorkshopNotes','popup,width=550,height=500')
+ if(!notes){alert('Allow pop-ups to open speaker notes. Share only the presentation tab.');return}
+ notes.document.title='Presenter notes · Share only the workshop tab'
+ notes.document.body.style.cssText='font:22px/1.55 system-ui;padding:24px;color:#0b1f3a'
+ updateNotes()
+ $('#notes').blur()
+ notes.focus()
+}
 function fit(){
- const slide=deck[index],box=slide.firstElementChild
+ const box=deck[index].firstElementChild
  box.style.zoom=1
- const height=innerHeight*.755
- const ratio=Math.min(height/box.offsetHeight,box.clientWidth/box.scrollWidth,1)
- if(ratio<1)box.style.zoom=ratio
+ const max=$('main').clientHeight*.755
+ for(let i=0;i<9;i++){
+  const ratio=Math.min(max/box.getBoundingClientRect().height,box.clientWidth/box.scrollWidth)
+  if(ratio>=.999)break
+  box.style.zoom=Number(box.style.zoom)*Math.max(.80,Math.pow(ratio,.65)*.995)
+ }
 }
 function show(n){
+ if(document.activeElement.closest('nav'))document.activeElement.blur()
  deck[index].classList.remove('active')
  index=Math.max(0,Math.min(n,deck.length-1))
  deck[index].classList.add('active')
- document.body.classList.toggle('dark',index===0||index===19)
+ document.body.classList.toggle('dark',index===0||index===deck.length-1)
  $('#current').textContent=pad(index+1)
  $('#prev').disabled=index===0
- $('#next').disabled=index===19
- $('#progress').style.width=(index+1)*5+'%'
+ $('#next').disabled=index===deck.length-1
+ $('#progress').style.width=(index+1)*100/deck.length+'%'
+ fit()
+ updateNotes()
+}
+const calc=$('#calc')
+function calculate(){
+ const fields=[...calc.querySelectorAll('input')]
+ const [spend,reach,clicks,enquiries,orders,price,cost]=fields.map(f=>f.valueAsNumber)
+ const revenue=price*orders, balance=revenue-spend-cost*orders
+ const money=n=>(n<0?'−₹':'₹')+Math.abs(n).toLocaleString('en-IN',{maximumFractionDigits:2})
+ const per=n=>n?money(spend/n):'—'
+ $('#results').innerHTML=fields.some(f=>!f.validity.valid)?'Enter non-negative values and whole numbers for counts.':[
+ ['Cost per 1,000 reached',per(reach/1000)],['Click → enquiry',clicks?(100*enquiries/clicks).toFixed(1)+'%':'—'],['Cost per enquiry',per(enquiries)],['Ad cost per order',per(orders)],['Revenue',money(revenue)],['ROAS',spend?(revenue/spend).toFixed(2)+'×':'—'],['Before fixed costs',money(balance)]
+ ].map(([k,v])=>'<div>'+k+'<b>'+v+'</b></div>').join('')
+ $('#results').classList.toggle('loss',balance<0)
  fit()
 }
+calc.oninput=calculate
+calc.onreset=()=>requestAnimationFrame(calculate)
+calc.onsubmit=e=>e.preventDefault()
 $('#prev').onclick=()=>show(index-1)
 $('#next').onclick=()=>show(index+1)
 $('#full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()
 if(!document.fullscreenEnabled)$('#full').style.display='none'
 addEventListener('keydown',e=>{
- if(e.altKey||e.ctrlKey||e.metaKey)return
+ if(dialog.open||e.altKey||e.ctrlKey||e.metaKey||e.target.matches('input,textarea,select'))return
+ if(e.key===' '&&e.target.matches('button')&&e.target.matches(':focus-visible')&&!e.target.matches('#next,#prev'))return
+ if(e.key==='o')return dialog.showModal()
+ if(e.key==='n')return $('#notes').click()
  const d={ArrowLeft:-1,ArrowRight:1,ArrowDown:1,ArrowUp:-1,' ':1}[e.key]
  if(d){e.preventDefault();show(index+d)}
 })
 let start
-addEventListener('touchstart',e=>start=e.touches.length===1?e.touches[0]:null,{passive:true})
+addEventListener('touchstart',e=>start=!dialog.open&&!e.target.closest('input,button,a')&&e.touches.length===1?e.touches[0]:null,{passive:true})
 addEventListener('touchend',e=>{
  if(!start)return
  const end=e.changedTouches[0],dx=start.clientX-end.clientX
@@ -267,6 +461,6 @@ addEventListener('touchend',e=>{
 })
 addEventListener('resize',fit)
 show(0)
+calculate()
 document.fonts.ready.then(fit)
-</script>
-</body></html>
+</script></body></html>
